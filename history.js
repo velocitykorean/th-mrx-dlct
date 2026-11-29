@@ -878,6 +878,30 @@ const PODCAST_HISTORY = [
     "metadata_file": "metadata_ep71_20261128_213547.json",
     "channel": "THE MARXIAN DIALECTIC",
     "handle": "@TheMarxianDialectic"
+  },
+  {
+    "episode": 73,
+    "topic": "Historical Materialism: Why Technology and Economics Drive Human Destiny",
+    "date": "2026-11-29T21:49:32.730381",
+    "duration_sec": 1294.76,
+    "duration_min": 21.58,
+    "video_file": "marx_ep73_20261129_213534.mp4",
+    "thumbnail_file": "thumb_ep73_20261129_213534.jpg",
+    "metadata_file": "metadata_ep73_20261129_213534.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic"
+  },
+  {
+    "episode": 73,
+    "topic": "Historical Materialism: Why Technology and Economics Drive Human Destiny",
+    "date": "2026-11-29T21:49:32.730381",
+    "duration_sec": 1294.76,
+    "duration_min": 21.58,
+    "video_file": "marx_ep73_20261129_213534.mp4",
+    "thumbnail_file": "thumb_ep73_20261129_213534.jpg",
+    "metadata_file": "metadata_ep73_20261129_213534.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
