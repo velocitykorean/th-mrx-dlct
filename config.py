@@ -86,3 +86,42 @@ FONT_CANDIDATES = [
 ]
 FONT_PATH = next((p for p in FONT_CANDIDATES if os.path.exists(p)), "arial.ttf")
 FALLBACK_FONT_PATH = FONT_PATH
+
+
+# ---------------------------------------------------------------------------
+# Publishing, branding & upload configuration
+# ---------------------------------------------------------------------------
+VIDEO_FILE_PREFIX = "marx"
+BRAND_NAME = "Karl Marx"
+NARRATOR_PERSONA = (
+    "Karl Marx's intellectual heir and the lead philosopher for 'The Marxian Dialectic'. "
+    "Rigorous, dialectical, historically grounded narration with a prophet's moral seriousness "
+    "and a scholar's attention to economic detail."
+)
+ABOUT_TEXT = (
+    "The Marxian Dialectic is a documentary channel devoted to Karl Marx's critique of political economy, "
+    "historical materialism, alienation, class struggle, ideology, and the philosophical argument for "
+    "human emancipation."
+)
+SIGNATURE_QUOTE = "The philosophers have only interpreted the world, in various ways. The point, however, is to change it."
+SIGNATURE_AUTHOR = "Karl Marx, Theses on Feuerbach (1845)"
+RECOMMENDED_RESOURCES = [
+    "Capital, Volume I (1867)",
+    "The Communist Manifesto (1848)",
+    "Economic and Philosophic Manuscripts of 1844",
+    "The German Ideology (1845-46)",
+    "Grundrisse (1857-58)",
+    "The Eighteenth Brumaire of Louis Bonaparte (1852)",
+]
+HASHTAGS = "#KarlMarx #Marxism #Philosophy #PoliticalEconomy"
+YOUTUBE_TAGS = [
+    "Karl Marx", "Marxism", "Philosophy", "Political Economy", "Capitalism",
+    "Historical Materialism", "Alienation", "Class Struggle", "Commodity Fetishism",
+    "Surplus Value", "Dialectics", "The Marxian Dialectic",
+]
+YOUTUBE_CHANNEL_ID = "UCsSlxEZXmgA-P01kz27SqaA"
+YOUTUBE_PLAYLIST_TITLE = "The Marxian Dialectic | Full Episodes"
+YOUTUBE_CATEGORY_ID = "27"
+YOUTUBE_UPLOAD_DAYS = list(range(7))
+ENABLE_KEN_BURNS = True
+THUMBNAIL_CENTER_X = 1355
