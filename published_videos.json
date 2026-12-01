@@ -457,5 +457,21 @@
     "metadata_file": "metadata_ep73_20261129_213534.json",
     "channel": "THE MARXIAN DIALECTIC",
     "handle": "@TheMarxianDialectic"
+  },
+  {
+    "episode": 74,
+    "topic": "Commodity Fetishism: The Secret Mysticism of the Marketplace",
+    "dialogue_hash": "f8c07dd91a2651e0da698a34c82622524611c97d884509b4ef5f41638e4b3b5c",
+    "date": "2026-12-01T05:02:16.443453",
+    "duration_sec": 559.19,
+    "duration_min": 9.32,
+    "video_file": "marx_ep74_20261201_044008.mp4",
+    "thumbnail_file": "thumb_ep74_20261201_044008.jpg",
+    "metadata_file": "metadata_ep74_20261201_044008.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/zBOIzQoQMss"
   }
 ]
