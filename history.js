@@ -474,6 +474,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/zBOIzQoQMss"
+  },
+  {
+    "episode": 75,
+    "topic": "The Secret of Surplus Value: The Hidden Engine of Capital Accumulation",
+    "dialogue_hash": "94a15029542b3989c37e0f693d4fd32558fd3e0f9ba70d043e2c323e21d4d46c",
+    "date": "2026-12-02T12:56:24.947142",
+    "duration_sec": 573.6,
+    "duration_min": 9.56,
+    "video_file": "marx_ep75_20261202_122602.mp4",
+    "thumbnail_file": "thumb_ep75_20261202_122602.jpg",
+    "metadata_file": "metadata_ep75_20261202_122602.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/tMCopwxXvQU"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
