@@ -490,6 +490,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/tMCopwxXvQU"
+  },
+  {
+    "episode": 76,
+    "topic": "The Industrial Reserve Army: Why Capital Cannot Tolerate Full Employment",
+    "dialogue_hash": "bb9619b7b72eaa171ae966250a7c9f32d3d2cbf6658f2fa525c6578a7c04bee1",
+    "date": "2026-12-03T16:54:25.049633",
+    "duration_sec": 586.75,
+    "duration_min": 9.78,
+    "video_file": "marx_ep76_20261203_163112.mp4",
+    "thumbnail_file": "thumb_ep76_20261203_163112.jpg",
+    "metadata_file": "metadata_ep76_20261203_163112.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/evUNO7H_4DQ"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
