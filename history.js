@@ -506,6 +506,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/evUNO7H_4DQ"
+  },
+  {
+    "episode": 77,
+    "topic": "The Fetish of Money: The Universal Whore and Alienated God of Mankind",
+    "dialogue_hash": "e19e1733a6c8bb9d989ea350f1a0a6d616a2e65052524bf3680b82bb422fb723",
+    "date": "2026-12-04T22:24:24.820161",
+    "duration_sec": 546.64,
+    "duration_min": 9.11,
+    "video_file": "marx_ep77_20261204_215848.mp4",
+    "thumbnail_file": "thumb_ep77_20261204_215848.jpg",
+    "metadata_file": "metadata_ep77_20261204_215848.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/TEADAhY_MV0"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
