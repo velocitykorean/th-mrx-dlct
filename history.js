@@ -522,6 +522,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/TEADAhY_MV0"
+  },
+  {
+    "episode": 78,
+    "topic": "The Realm of Freedom: Marx's True Vision of Human Flourishing",
+    "dialogue_hash": "711fb988ddd31ddba1a484cec74c52702f668695edb23b5c7dd2e9cfac3c74d4",
+    "date": "2026-12-05T22:09:31.602781",
+    "duration_sec": 513.41,
+    "duration_min": 8.56,
+    "video_file": "marx_ep78_20261205_215232.mp4",
+    "thumbnail_file": "thumb_ep78_20261205_215232.jpg",
+    "metadata_file": "metadata_ep78_20261205_215232.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/0HV6XypObnI"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
