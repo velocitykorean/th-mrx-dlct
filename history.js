@@ -538,6 +538,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/0HV6XypObnI"
+  },
+  {
+    "episode": 79,
+    "topic": "Marx’s Method: From Commodity Analysis to Critique of Right",
+    "dialogue_hash": "35b21a14e933ef5b4ae858bfdcab248c8e5b04eab89c89ffc39ba607fba6611e",
+    "date": "2026-12-06T22:17:37.897925",
+    "duration_sec": 553.11,
+    "duration_min": 9.22,
+    "video_file": "marx_ep79_20261206_214940.mp4",
+    "thumbnail_file": "thumb_ep79_20261206_214940.jpg",
+    "metadata_file": "metadata_ep79_20261206_214940.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/R0OeAzOICfU"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
