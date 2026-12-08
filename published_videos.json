@@ -553,5 +553,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/R0OeAzOICfU"
+  },
+  {
+    "episode": 80,
+    "topic": "Marx on the Social Character of Production: Cooperative Labor",
+    "dialogue_hash": "41a2fd9a7ca99a7d0c46123f393c009af48c7273f291a187bea1254b44d266aa",
+    "date": "2026-12-08T03:52:56.042074",
+    "duration_sec": 553.46,
+    "duration_min": 9.22,
+    "video_file": "marx_ep80_20261208_033034.mp4",
+    "thumbnail_file": "thumb_ep80_20261208_033034.jpg",
+    "metadata_file": "metadata_ep80_20261208_033034.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/MYYxHtCWLQ8"
   }
 ]
