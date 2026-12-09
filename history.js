@@ -570,6 +570,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/MYYxHtCWLQ8"
+  },
+  {
+    "episode": 81,
+    "topic": "Marx on Primitive Accumulation and the Violence of Origins",
+    "dialogue_hash": "b004b791c5f524dddcc3bc6258d80ce5cecc6956cc6d7062e3a56b98d07b9b2f",
+    "date": "2026-12-09T01:11:30.055726",
+    "duration_sec": 549.79,
+    "duration_min": 9.16,
+    "video_file": "marx_ep81_20261209_004342.mp4",
+    "thumbnail_file": "thumb_ep81_20261209_004342.jpg",
+    "metadata_file": "metadata_ep81_20261209_004342.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/TszCs1gZ2A4"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
