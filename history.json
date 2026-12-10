@@ -585,5 +585,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/TszCs1gZ2A4"
+  },
+  {
+    "episode": 82,
+    "topic": "Marx on Wage-Labor as Value-Extraction, Not Charity",
+    "dialogue_hash": "158ea76ace16a1f3d220930cfd41eedbfb83b9f4ae288055d7392863e1f3eccd",
+    "date": "2026-12-10T05:18:15.030909",
+    "duration_sec": 537.9,
+    "duration_min": 8.96,
+    "video_file": "marx_ep82_20261210_050048.mp4",
+    "thumbnail_file": "thumb_ep82_20261210_050048.jpg",
+    "metadata_file": "metadata_ep82_20261210_050048.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/3vW1n6ax1dE"
   }
 ]
