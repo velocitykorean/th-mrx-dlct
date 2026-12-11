@@ -602,6 +602,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/3vW1n6ax1dE"
+  },
+  {
+    "episode": 83,
+    "topic": "Marx on the Class Struggle over the Working Day",
+    "dialogue_hash": "7226ce1664e33462c7d4f6de0a137b91b542f5e2aefc565a7c3cfdc170f62385",
+    "date": "2026-12-11T07:26:51.256262",
+    "duration_sec": 491.23,
+    "duration_min": 8.19,
+    "video_file": "marx_ep83_20261211_070709.mp4",
+    "thumbnail_file": "thumb_ep83_20261211_070709.jpg",
+    "metadata_file": "metadata_ep83_20261211_070709.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/Csss8dZ_OL0"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
