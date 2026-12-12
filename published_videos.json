@@ -617,5 +617,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/Csss8dZ_OL0"
+  },
+  {
+    "episode": 84,
+    "topic": "Marx’s Critique of Human Rights Against Capital’s “Freedom”",
+    "dialogue_hash": "d9403095cc9e7bd6224d12e98381230a377c4a9179205a730a8934d2c71b98dd",
+    "date": "2026-12-12T07:17:01.116258",
+    "duration_sec": 530.68,
+    "duration_min": 8.84,
+    "video_file": "marx_ep84_20261212_070300.mp4",
+    "thumbnail_file": "thumb_ep84_20261212_070300.jpg",
+    "metadata_file": "metadata_ep84_20261212_070300.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/VoQKla0AxjQ"
   }
 ]
