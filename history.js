@@ -634,6 +634,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/VoQKla0AxjQ"
+  },
+  {
+    "episode": 85,
+    "topic": "Marx on the Fetishism of Statistics and “National Accounts”",
+    "dialogue_hash": "0f486407f204eb5223d127fbb1419df12dfcf4dc52737a183bcc69cd0e731ca6",
+    "date": "2026-12-13T05:51:24.767792",
+    "duration_sec": 526.84,
+    "duration_min": 8.78,
+    "video_file": "marx_ep85_20261213_053713.mp4",
+    "thumbnail_file": "thumb_ep85_20261213_053713.jpg",
+    "metadata_file": "metadata_ep85_20261213_053713.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/2GzRXwxF-kM"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
