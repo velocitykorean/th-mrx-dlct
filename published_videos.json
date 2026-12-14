@@ -649,5 +649,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/2GzRXwxF-kM"
+  },
+  {
+    "episode": 86,
+    "topic": "Marx on the Capitalist State: Force of the Class Relation",
+    "dialogue_hash": "cab1265545a4d5f945b07ad8c4d2b6680ea376c4129fe8224ba33e279587cc20",
+    "date": "2026-12-14T05:26:30.442467",
+    "duration_sec": 563.19,
+    "duration_min": 9.39,
+    "video_file": "marx_ep86_20261214_050015.mp4",
+    "thumbnail_file": "thumb_ep86_20261214_050015.jpg",
+    "metadata_file": "metadata_ep86_20261214_050015.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/VCpGGozkUoE"
   }
 ]
