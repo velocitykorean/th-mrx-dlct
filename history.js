@@ -666,6 +666,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/VCpGGozkUoE"
+  },
+  {
+    "episode": 87,
+    "topic": "Marx on Capitalist Credit: Anticipation, Risk, and Breakdown",
+    "dialogue_hash": "4d6e64a69fc22503020eb1b9eb65e45a4b30982ece3d23f9bb089f88f19e384a",
+    "date": "2026-12-15T11:46:05.030069",
+    "duration_sec": 561.16,
+    "duration_min": 9.35,
+    "video_file": "marx_ep87_20261215_112341.mp4",
+    "thumbnail_file": "thumb_ep87_20261215_112341.jpg",
+    "metadata_file": "metadata_ep87_20261215_112341.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/yIPKKFNTzUQ"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
