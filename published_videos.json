@@ -681,5 +681,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/yIPKKFNTzUQ"
+  },
+  {
+    "episode": 88,
+    "topic": "Marx’s Theory of Crisis as Overaccumulation, Not Accident",
+    "dialogue_hash": "49d7395c4811e15252db36c80e1ffec09ea0a825d52c94c0a43722bc29d36ab3",
+    "date": "2026-12-16T07:23:45.027436",
+    "duration_sec": 559.74,
+    "duration_min": 9.33,
+    "video_file": "marx_ep88_20261216_065758.mp4",
+    "thumbnail_file": "thumb_ep88_20261216_065758.jpg",
+    "metadata_file": "metadata_ep88_20261216_065758.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/ABaOY9SoFy8"
   }
 ]
