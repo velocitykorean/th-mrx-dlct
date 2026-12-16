@@ -698,6 +698,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/ABaOY9SoFy8"
+  },
+  {
+    "episode": 89,
+    "topic": "Marx on the Reserve of Labor-Power and Desperation",
+    "dialogue_hash": "c580a029593c00955cb8ec9ca18d54c65ae9a10cbb43a119b2dbf92f0455c68b",
+    "date": "2026-12-16T22:28:08.652638",
+    "duration_sec": 517.14,
+    "duration_min": 8.62,
+    "video_file": "marx_ep89_20261216_221027.mp4",
+    "thumbnail_file": "thumb_ep89_20261216_221027.jpg",
+    "metadata_file": "metadata_ep89_20261216_221027.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/96Q44vJeMNE"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
