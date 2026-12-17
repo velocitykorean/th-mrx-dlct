@@ -713,5 +713,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/96Q44vJeMNE"
+  },
+  {
+    "episode": 90,
+    "topic": "Marx on the Difference Between Means and Ends",
+    "dialogue_hash": "6e218089e1d0328b03157da84d37e283d04f2805a74537d800942f2c73370154",
+    "date": "2026-12-17T19:27:28.943506",
+    "duration_sec": 551.99,
+    "duration_min": 9.2,
+    "video_file": "marx_ep90_20261217_185934.mp4",
+    "thumbnail_file": "thumb_ep90_20261217_185934.jpg",
+    "metadata_file": "metadata_ep90_20261217_185934.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/SDS-naH4i5k"
   }
 ]
