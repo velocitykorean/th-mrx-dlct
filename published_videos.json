@@ -729,5 +729,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/SDS-naH4i5k"
+  },
+  {
+    "episode": 91,
+    "topic": "Marx on the Fetish of the Clock-Time Wage",
+    "dialogue_hash": "03ccb0416e9cb9a63edd6de83b77b64cf168da46e0abb477c7cb21cb4fdebf54",
+    "date": "2026-12-18T19:15:18.210844",
+    "duration_sec": 530.36,
+    "duration_min": 8.84,
+    "video_file": "marx_ep91_20261218_185026.mp4",
+    "thumbnail_file": "thumb_ep91_20261218_185026.jpg",
+    "metadata_file": "metadata_ep91_20261218_185026.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/wyR5r2J7nT4"
   }
 ]
