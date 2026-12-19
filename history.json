@@ -745,5 +745,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/wyR5r2J7nT4"
+  },
+  {
+    "episode": 92,
+    "topic": "Marx on the Fetish of Productivity Gains and Automation Disquiet",
+    "dialogue_hash": "fcb7dc1b0ec87cd344180234530867369d02b8821612113c827a431cf14afe19",
+    "date": "2026-12-19T18:48:57.093078",
+    "duration_sec": 557.01,
+    "duration_min": 9.28,
+    "video_file": "marx_ep92_20261219_182052.mp4",
+    "thumbnail_file": "thumb_ep92_20261219_182052.jpg",
+    "metadata_file": "metadata_ep92_20261219_182052.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/v2R6mtZ8HF4"
   }
 ]
