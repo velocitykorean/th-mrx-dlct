@@ -761,5 +761,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/v2R6mtZ8HF4"
+  },
+  {
+    "episode": 93,
+    "topic": "Marx on Fetishized Patents and Intellectual Property’s Rent",
+    "dialogue_hash": "cca2307acafbaa3eed25720d58e13ade35a7d1fe806e1da6f5dd781825a05399",
+    "date": "2026-12-20T18:41:59.469398",
+    "duration_sec": 602.78,
+    "duration_min": 10.05,
+    "video_file": "marx_ep93_20261220_181803.mp4",
+    "thumbnail_file": "thumb_ep93_20261220_181803.jpg",
+    "metadata_file": "metadata_ep93_20261220_181803.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/zsFmz9E5M-g"
   }
 ]
