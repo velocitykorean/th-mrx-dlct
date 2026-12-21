@@ -778,6 +778,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/zsFmz9E5M-g"
+  },
+  {
+    "episode": 94,
+    "topic": "Marx on the Fetish of “Normal” Prices and Competition",
+    "dialogue_hash": "558f5a4b3d1e7abfdac293de368ad2fd14d0e159b9854cf7dcca0d048aa0266a",
+    "date": "2026-12-21T22:24:39.599858",
+    "duration_sec": 554.04,
+    "duration_min": 9.23,
+    "video_file": "marx_ep94_20261221_220233.mp4",
+    "thumbnail_file": "thumb_ep94_20261221_220233.jpg",
+    "metadata_file": "metadata_ep94_20261221_220233.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/PhnNhTpFl9A"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
