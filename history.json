@@ -793,5 +793,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/PhnNhTpFl9A"
+  },
+  {
+    "episode": 95,
+    "topic": "Marx’s Critique of Utopian Socialism: Reform or Revolution?",
+    "dialogue_hash": "86be50aaec6d965a67e0b5562b4bc7b86e8799e20d2bc60e67e7d16e8e2bd52d",
+    "date": "2026-12-22T20:48:37.237106",
+    "duration_sec": 581.6,
+    "duration_min": 9.69,
+    "video_file": "marx_ep95_20261222_202429.mp4",
+    "thumbnail_file": "thumb_ep95_20261222_202429.jpg",
+    "metadata_file": "metadata_ep95_20261222_202429.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/uxi44TlQjbI"
   }
 ]
