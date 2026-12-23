@@ -810,6 +810,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/uxi44TlQjbI"
+  },
+  {
+    "episode": 96,
+    "topic": "Marx’s Critique of Ricardo’s Socialism: “Rents” and Revolution",
+    "dialogue_hash": "5947b2729453186a6b8b0389e2de782074fe559e50782c5631cfe79b21ad4f89",
+    "date": "2026-12-23T20:15:18.475613",
+    "duration_sec": 538.62,
+    "duration_min": 8.98,
+    "video_file": "marx_ep96_20261223_195605.mp4",
+    "thumbnail_file": "thumb_ep96_20261223_195605.jpg",
+    "metadata_file": "metadata_ep96_20261223_195605.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/mp3voR0Lric"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
