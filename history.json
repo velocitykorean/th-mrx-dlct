@@ -825,5 +825,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/mp3voR0Lric"
+  },
+  {
+    "episode": 97,
+    "topic": "Marx on Historical Progress Through Class Conflict, Not Evolution",
+    "dialogue_hash": "c625b632b60875ac2d9adfb591231f35ff5f24a641f9899de5164a49721ef76a",
+    "date": "2026-12-24T20:10:54.930467",
+    "duration_sec": 554.82,
+    "duration_min": 9.25,
+    "video_file": "marx_ep97_20261224_195717.mp4",
+    "thumbnail_file": "thumb_ep97_20261224_195717.jpg",
+    "metadata_file": "metadata_ep97_20261224_195717.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/yIUMlhbpIdg"
   }
 ]
