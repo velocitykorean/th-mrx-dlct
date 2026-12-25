@@ -841,5 +841,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/yIUMlhbpIdg"
+  },
+  {
+    "episode": 98,
+    "topic": "Marx on Surplus-Labor’s Moral Economy and Bedrock Needs",
+    "dialogue_hash": "c3d17a906282372b6e4ad8ec32175de59d3642107d55af4e0ee7617eeba81e96",
+    "date": "2026-12-25T20:11:17.651975",
+    "duration_sec": 530.97,
+    "duration_min": 8.85,
+    "video_file": "marx_ep98_20261225_194651.mp4",
+    "thumbnail_file": "thumb_ep98_20261225_194651.jpg",
+    "metadata_file": "metadata_ep98_20261225_194651.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/RFBF_fCUis8"
   }
 ]
