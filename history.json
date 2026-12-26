@@ -857,5 +857,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/RFBF_fCUis8"
+  },
+  {
+    "episode": 99,
+    "topic": "Marx on the “Socialization of Labour” Through Capital",
+    "dialogue_hash": "4a99c868c89ba90c890ff028f3369252f351fb391546970af1a119bff7b0cfd8",
+    "date": "2026-12-26T19:11:13.306711",
+    "duration_sec": 533.51,
+    "duration_min": 8.89,
+    "video_file": "marx_ep99_20261226_184953.mp4",
+    "thumbnail_file": "thumb_ep99_20261226_184953.jpg",
+    "metadata_file": "metadata_ep99_20261226_184953.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/Zh4ncziVsOE"
   }
 ]
