@@ -874,6 +874,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/Zh4ncziVsOE"
+  },
+  {
+    "episode": 100,
+    "topic": "Marx on the Fetish of Competition and the “Natural” Market",
+    "dialogue_hash": "efa4b63e223c397ba5d2f3ee93e9d2ba9bdaef6614f2a930f9ccf2864c839106",
+    "date": "2026-12-27T19:13:26.177404",
+    "duration_sec": 560.65,
+    "duration_min": 9.34,
+    "video_file": "marx_ep100_20261227_185107.mp4",
+    "thumbnail_file": "thumb_ep100_20261227_185107.jpg",
+    "metadata_file": "metadata_ep100_20261227_185107.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/p_OG_to6Lp8"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
