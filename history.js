@@ -906,6 +906,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/OuMmQS7_Iw8"
+  },
+  {
+    "episode": 102,
+    "topic": "Marx on the Working Day as Struggle over Living-Time",
+    "dialogue_hash": "4a34c6860cfda8e9256e0e1bda5d4f8424dec19de2e6196781d7ecc54b67a632",
+    "date": "2026-12-29T21:32:58.745679",
+    "duration_sec": 544.12,
+    "duration_min": 9.07,
+    "video_file": "marx_ep102_20261229_211054.mp4",
+    "thumbnail_file": "thumb_ep102_20261229_211054.jpg",
+    "metadata_file": "metadata_ep102_20261229_211054.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/HPk8OHBWLng"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
