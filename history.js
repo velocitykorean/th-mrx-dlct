@@ -890,6 +890,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/p_OG_to6Lp8"
+  },
+  {
+    "episode": 101,
+    "topic": "Marx and the Fetish of Ownership: Private Title to Labor",
+    "dialogue_hash": "1cc345703ab5140463ab0317155c4de7faaf92d776c8cf69d43db6eb70a9cc36",
+    "date": "2026-12-29T00:01:30.182612",
+    "duration_sec": 508.83,
+    "duration_min": 8.48,
+    "video_file": "marx_ep101_20261228_234746.mp4",
+    "thumbnail_file": "thumb_ep101_20261228_234746.jpg",
+    "metadata_file": "metadata_ep101_20261228_234746.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/OuMmQS7_Iw8"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
