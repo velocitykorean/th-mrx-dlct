@@ -921,5 +921,21 @@
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/HPk8OHBWLng"
+  },
+  {
+    "episode": 103,
+    "topic": "Marx on Fetishized “Freedom of Contract” and Coercion",
+    "dialogue_hash": "19db9b63be92eb500fce3b1b308c39ef23fadc7d26771439019c44cd37c4ad9f",
+    "date": "2026-12-30T20:57:54.759315",
+    "duration_sec": 521.02,
+    "duration_min": 8.68,
+    "video_file": "marx_ep103_20261230_204416.mp4",
+    "thumbnail_file": "thumb_ep103_20261230_204416.jpg",
+    "metadata_file": "metadata_ep103_20261230_204416.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/SaBmgRLmsec"
   }
 ]
