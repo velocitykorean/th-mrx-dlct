@@ -938,6 +938,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/SaBmgRLmsec"
+  },
+  {
+    "episode": 104,
+    "topic": "Marx on the Fetish of “Management” and Labor Discipline",
+    "dialogue_hash": "e7ab2f2d19920620dd41837fe13def17b4c931d6a84c2ddba160cab090994ad5",
+    "date": "2026-12-31T21:18:40.397456",
+    "duration_sec": 531.73,
+    "duration_min": 8.86,
+    "video_file": "marx_ep104_20261231_205457.mp4",
+    "thumbnail_file": "thumb_ep104_20261231_205457.jpg",
+    "metadata_file": "metadata_ep104_20261231_205457.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/X6Fo4KAZvvo"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
