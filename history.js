@@ -954,6 +954,22 @@ const PODCAST_HISTORY = [
     "youtube_status": "uploaded",
     "facebook_status": "skipped",
     "youtube_url": "https://youtu.be/X6Fo4KAZvvo"
+  },
+  {
+    "episode": 105,
+    "topic": "Marx on the Labour-Time Criterion for Exploitation",
+    "dialogue_hash": "1c7371abd5658f9606a8bab3a9ab7df71d2988d691a9e570aaeea5660fa9d278",
+    "date": "2027-01-01T21:42:51.500274",
+    "duration_sec": 538.69,
+    "duration_min": 8.98,
+    "video_file": "marx_ep105_20270101_211828.mp4",
+    "thumbnail_file": "thumb_ep105_20270101_211828.jpg",
+    "metadata_file": "metadata_ep105_20270101_211828.json",
+    "channel": "THE MARXIAN DIALECTIC",
+    "handle": "@TheMarxianDialectic",
+    "youtube_status": "uploaded",
+    "facebook_status": "skipped",
+    "youtube_url": "https://youtu.be/6LTVncfSgh0"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
